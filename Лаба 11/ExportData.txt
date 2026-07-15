@@ -1,0 +1,6 @@
+username,name,start_date,end_date,price,article
+luca6,Munich Oktoberfest,2024-09-20 00:00:00,2024-09-30 00:00:00,1700,MUN001
+charlotte15,Budapest Spa Trip,2024-03-15 00:00:00,2024-03-22 00:00:00,1250,BUD001
+anna1,Porto Wine Trip,2024-10-01 00:00:00,2024-10-06 00:00:00,1150,POR001
+maria5,Dublin Adventure,2024-08-15 00:00:00,2024-08-25 00:00:00,1550,DUB001
+mia11,Berlin Tour 2024,2024-05-01 00:00:00,2024-05-07 00:00:00,1000,BER001
